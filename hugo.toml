@@ -45,6 +45,11 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   blurb = "Renders pages server-side with the engine and streams frames (plus a click hit-map) to a thin client over a JSON WebSocket protocol, forwarding clicks/scrolls/keys back as navigation. SSRF-guarded. The server half of the wasmdesk in-desktop browser."
   badge = true
 [[params.repos]]
+  name = "browser"
+  role = "Desktop web browser"
+  type = "cli"
+  blurb = "A native desktop browser window with tabs, an address bar and back/forward/reload. Pages are rendered by the engine through browserproxy, in-process; the window and widgets come from go-widgets. No Chromium, no system WebView. First version: no bookmarks, downloads, zoom or find-in-page yet."
+[[params.repos]]
   name = "webtest"
   role = "Browser-automation CLI"
   type = "cli"
