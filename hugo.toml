@@ -65,7 +65,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   n = "2–2.4"
   title = "JavaScript + dynamic render"
   state = "shipping"
-  text = "goja bound to a real DOM with fetch()/XHR and laid-out-geometry read-back; a settle-then-render loop reflects script-driven DOM mutations, on both the plain and click-hit-map paths."
+  text = "goja bound to a real DOM with fetch()/XHR and laid-out-geometry read-back; a settle-then-render loop reflects script-driven DOM mutations, on both the plain and click-hit-map paths. Pages that reload themselves through a ServiceWorker get past their loading screen, and Cache Storage is available to them (v0.52.0)."
 [[params.phases]]
   n = "3"
   title = "browserproxy"
